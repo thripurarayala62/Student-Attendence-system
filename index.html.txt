@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Attendance System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Student Attendance System</h1>
+    <p>Manage and Track Student Attendance</p>
+</header>
+
+<div class="container">
+
+    <section class="stats">
+        <div class="card">
+            <h3>Total Students</h3>
+            <h2 id="total">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Present</h3>
+            <h2 id="present">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Absent</h3>
+            <h2 id="absent">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Attendance</h3>
+            <h2 id="percentage">0%</h2>
+        </div>
+    </section>
+
+    <section class="panel">
+        <h2>Add Student</h2>
+
+        <input type="text" id="studentName"
+        placeholder="Enter student name">
+
+        <input type="text" id="rollNumber"
+        placeholder="Enter roll number">
+
+        <button onclick="addStudent()">Add Student</button>
+    </section>
+
+    <section class="panel">
+        <h2>Mark Attendance</h2>
+
+        <input type="date" id="attendanceDate">
+
+        <div id="studentList"></div>
+    </section>
+
+    <section class="panel">
+        <h2>Attendance Report</h2>
+        <div id="report"></div>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
